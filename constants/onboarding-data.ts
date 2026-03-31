@@ -1,37 +1,28 @@
-import { Image } from 'react-native';
-import { createElement } from 'react';
 
+// onboarding-data.js
 export default [
   {
-    backgroundColor: '#fff',
-    image: createElement(Image, {
-      source: require('../assets/images/womens_clothing.png'),
-    }),
-    title: 'Welcome',
-    subtitle: 'Best app experience',
+    backgroundColor: '#740c15',
+    image: require('../assets/images/women-clothing.png'),
+    title: 'Discover Fashion',
+    subtitle: 'Browse the latest trends in women’s clothing',
   },
   {
-    backgroundColor: '#fdeb93',
-    image: createElement(Image, {
-      source: require('../assets/images/mens_clothing.png'),
-    }),
-    title: 'Fast',
-    subtitle: 'Super fast performance',
+    backgroundColor: '#cad1d9',
+    image: require('../assets/images/mens-clothing.png'),
+    title: 'Style for Men',
+    subtitle: 'Find quality and trendy outfits for men',
   },
   {
-    backgroundColor: '#fdeb93',
-    image: createElement(Image, {
-      source: require('../assets/images/jewlery.png'),
-    }),
-    title: 'Fast',
-    subtitle: 'Super fast performance',
+    backgroundColor: '#a68f74',
+    image: require('../assets/images/jewlery.png'),
+    title: 'Sparkle & Shine',
+    subtitle: 'Explore our wide range of jewelry and accessories',
   },
   {
-    backgroundColor: '#fdeb93',
-    image: createElement(Image, {
-      source: require('../assets/images/Eleectronics_new-removebg-preview.png'),
-    }),
-    title: 'Fast',
-    subtitle: 'Super fast performance',
+    backgroundColor: '#7eb9db',
+    image: require('../assets/images/electronics.png'),
+    title: 'Smart Electronics',
+    subtitle: 'Shop the latest gadgets and home electronics',
   },
 ];

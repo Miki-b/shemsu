@@ -1,6 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useRouter } from 'expo-router';
-import { StyleSheet } from 'react-native';
+import { StyleSheet, Image } from 'react-native';
 import Onboarding from 'react-native-onboarding-swiper';
 import onboardingData from '../constants/onboarding-data';
 
@@ -14,7 +14,12 @@ export default function OnboardingScreen() {
 
   return (
     <Onboarding
-      pages={onboardingData}
+      pages={onboardingData.map((page) => ({
+        backgroundColor: page.backgroundColor,
+        title: page.title,
+        subtitle: page.subtitle,
+        image: <Image source={page.image} style={styles.image} />,
+      }))}
       onDone={finishOnboarding}
       onSkip={finishOnboarding}
       showSkip
@@ -26,7 +31,6 @@ export default function OnboardingScreen() {
       doneLabel="Get Started"
       transitionAnimationDuration={600}
       containerStyles={styles.container}
-      imageContainerStyles={styles.imageContainer}
       titleStyles={styles.title}
       subTitleStyles={styles.subtitle}
     />
@@ -36,10 +40,13 @@ export default function OnboardingScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent: 'center',
+    justifyContent: 'start',
   },
-  imageContainer: {
-    marginBottom: 8,
+  image: {
+    marginTop: 40,
+    width: 500,
+    height: 550,
+    resizeMode: 'contain', // or 'cover'
   },
   title: {
     fontSize: 26,
